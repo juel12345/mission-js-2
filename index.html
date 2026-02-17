@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet"> -->
+
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar bg-base-100 shadow-sm">
+  <div class="navbar-start">
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" 
+        viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round"
+         stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="-1"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        <li><a>Home</a></li>
+       <li><a>About</a></li>
+       <li><a>product</a></li>
+       <li><a>contant</a></li>
+      </ul>
+    </div>
+    <a class="btn btn-ghost text-xl ">SwiftCart</a>
+  </div>
+  <div class="navbar-center hidden lg:flex">
+    <ul class="menu menu-horizontal px-1">
+      <li><a></a></li>   
+      <li><a>Home</a></li>
+      <li><a>About</a></li>
+      <li><a>product</a></li>
+      <li><a>contant</a></li>
+    </ul>
+  </div>
+ <div class="navbar-end flex items-center gap-2">
+    <i class="fa-solid fa-cart-arrow-down text-2xl"></i>
+    <span id="cart-count" class="font-bold text-blue-600">0</span>
+</div>
+ </div>
+    </header>
+
+<section>
+        <div
+  class="hero min-h-screen"
+  style="background-image: url(Assets/banner-image.png);"
+ >
+  <div class="hero-overlay"></div>
+  <div class="hero-content text-neutral-content text-center">
+    <div class="max-w-md">
+      <h1 class="mb-5 text-5xl font-bold">Best Collection For You</h1>
+      <p class="mb-5">
+        Discover the latest trends in fashion, electronics,
+         and more. Shop with confidence and style at SwiftCart.
+      </p>
+      <button class="btn btn-primary">SHOPNOW</button>
+    </div>
+  </div>
+  </div>
+</section>
+   
+<section>
+    <h2 class="font-bold text-center text-2xl">Why Choose Us</h2>
+    <p class="text-center text-1xl gap-4 p-2">We provide the best shopping experience with top-notch services.</p>
+    
+
+
+<section class="flex gap-4 p-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 bg-slate-100">
+
+  <div class="relative bg-white p-8 rounded-xl shadow-sm border border-gray-100 text-center pt-12">
+     <div class="absolute -top-6 left-1/2 -translate-x-1/2 w-14 h-14 bg-indigo-100 rounded-xl flex items-center justify-center">
+                    <i class="fa-solid fa-truck text-black text-xl"></i>
+                </div>
+  <div class="p-6">
+    <h2 class="text-xl font-bold mb-2 justify-center">Fast Delivery</h2>
+    <p class="text-gray-700 mb-4">Get your orders delivered to your doorstep quickly and efficiently.</p>
+    
+  </div>
+</div>
+ <div class="relative bg-white p-8 rounded-xl shadow-sm border border-gray-100 text-center pt-12">
+     <div class="absolute -top-6 left-1/2 -translate-x-1/2 w-14 h-14 bg-indigo-100 rounded-xl flex items-center justify-center">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+  <div class="p-6">
+    <h2 class="text-xl font-bold mb-2 justify-center">24/7 Support</h2>
+    <p class="text-gray-700 mb-4">Our support team is available around the clock to assist you.</p>
+    
+  </div>
+</div>
+<div class="relative bg-white p-8 rounded-xl shadow-sm border border-gray-100 text-center pt-12">
+     <div class="absolute -top-6 left-1/2 -translate-x-1/2 w-14 h-14 bg-indigo-100 rounded-xl flex items-center justify-center">
+                    <i class="fa-brands fa-apple-pay"></i>
+                </div>
+  <div class="p-6">
+    <h2 class="text-xl font-bold mb-2 justify-center">Secure Payment</h2>
+    <p class="text-gray-700 mb-4">Experience safe and secure transactions with our
+     encrypted payment systems.</p>
+    
+  </div>
+</div>
+<div class="relative bg-white p-8 rounded-xl shadow-sm border border-gray-100 text-center pt-12">
+     <div class="absolute -top-6 left-1/2 -translate-x-1/2 w-14 h-14 bg-indigo-100 rounded-xl flex items-center justify-center">
+                   <i class="fa-solid fa-rotate-left text-black text-xl"></i>
+                </div>
+  <div class="p-6">
+    <h2 class="text-xl font-bold mb-2 justify-center">Easy Returns</h2>
+    <p class="text-gray-700 mb-4">Easy Returns
+Not satisfied? Return your products easily within 30 days.</p>
+    
+  </div>
+</div>
+
+</section>
+
+ <section class="bg-gray-100 p-10">
+  <section class="bg-gray-100 p-10">
+  <h2 class="text-center font-bold text-2xl mb-4">Pending Products</h2>
+  <div id="pending-container" 
+       class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+  </div>
+</section>
+
+
+ 
+
+ </section>
+
+
+ <section>
+  <h2 class="text-center text-2xl font-bold mt-6">Our Products</h2>
+
+  
+  <div class="flex justify-center gap-3 my-4">
+    <button onclick="loadAll()" class="bg-blue-600 text-white px-4 py-1 rounded">All</button>
+    <button onclick="loadCategory('electronics')" class=" bg-blue-600 border px-4 py-1 rounded">Electronics</button>
+    <button onclick="loadCategory('jewelery')" class="border px-4 py-1 rounded">Jewelery</button>
+    <button onclick="loadCategory(`men's clothing`)" class="border px-4 py-1 rounded">Men</button>
+    <button onclick="loadCategory(`women's clothing`)" class="border px-4 py-1 rounded">Women</button>
+  </div>
+
+    <div id="product-container" class="max-w-6xl mx-auto p-6 grid grid-cols-1 md:grid-cols-4 gap-6"></div>
+
+
+  <div id="modal" class="hidden fixed inset-0 bg-black bg-opacity-60 flex justify-center items-center">
+    <div class="bg-white w-[400px] p-6 rounded-lg" id="modal-content"></div>
+  </div>
+ </section>
+
+
+ <footer class="bg-base-200 text-base-content">
+  
+
+  <div class="footer sm:footer-horizontal p-10 max-w-7xl mx-auto">
+
+
+    <nav>
+      <h6 class="footer-title text-blue-600 font-bold">SwiftCart</h6>
+      <p>Your one-stop shop<br>
+         for all your fashion<br>
+         and lifestyle needs.</p>
+    </nav>
+
+    <nav>
+      <h6 class="footer-title">Company</h6>
+      <h1>About us</h1>
+       <h1>Contact</h1>
+        <h1>Jobs</h1> 
+        <h1>Press kit</h1>
+    </nav>
+
+    <nav>
+      <h6 class="footer-title">Legal</h6>
+     <h1>Terms </h1> 
+     <h1>Privacy </h1>
+    </nav>
+
+    <form>
+      <h6 class="footer-title">Newsletter</h6>
+      <div class="join">
+        <input type="email" placeholder="username@site.com"
+          class="input input-bordered join-item" />
+        <button class="btn btn-primary join-item">Subscribe</button>
+      </div>
+    </form>
+
+  </div>
+
+
+  <div class="bg-gradient-to-r from-black to-gray-800 text-white py-4">
+  <div class="max-w-7xl mx-auto px-6 
+              flex flex-col md:flex-row 
+              justify-between items-center">
+
+
+    <p>© 2026 SwiftCart - All rights reserved</p>
+
+    <div class="flex gap-4 text-xl">
+
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-instagram"></i>
+    </div>
+
+  </div>
+</footer>
+
+<script src="juel.js"></script>
+</body>
+</html>
